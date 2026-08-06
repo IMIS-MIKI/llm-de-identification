@@ -1,0 +1,94 @@
+{
+  "name" : "HIPAA Safe Harbor labels",
+  "description" : "Span labels based on the HIPAA Safe Harbor rules",
+  "language" : "en",
+  "tags" : [ {
+    "tag_name" : "Contact-Email",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Contact-Fax",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Contact-Telephone",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Dates-DOB",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Dates-DOD",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Dates-General",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Geographic-City",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Geographic-Country",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Geographic-Postal-Code",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Geographic-Region",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Geographic-State",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Geographic-Street",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Geographic-Street-Number",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Identification-Biometric",
+    "tag_description" : "(P) Biometric identifiers, including finger and voice prints"
+  }, {
+    "tag_name" : "Identification-IP",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Identification-Insurance-Number",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Identification-License-Number",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Identification-MRN",
+    "tag_description" : "Medical record numbers"
+  }, {
+    "tag_name" : "Identification-Serial-Numbers",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Identification-URL",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Identification-Uniquies",
+    "tag_description" : "Any other unique identifying number, characteristic, or code, except as permitted by paragraph (c) of this section [Paragraph (c) is presented below in the section “Re-identification”]; and"
+  }, {
+    "tag_name" : "Names-Birth-Name",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Names-First-Name",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Names-First-Name-Short",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Names-Middle-Name",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Names-Prefix",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Names-Suffix",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Names-Surname",
+    "tag_description" : null
+  }, {
+    "tag_name" : "Names-Surname-Short",
+    "tag_description" : null
+  } ],
+  "create_tag" : false
+}
